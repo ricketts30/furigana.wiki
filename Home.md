@@ -2,11 +2,11 @@ Welcome to the furigana wiki!
 
 Furigana are additional pnoteic readings that are applied to japanese Kanji characters to indicate which reading is meant in a particular piece of text.
 
-There is goog support for furigana in HTML via the &lt;ruby&gt; element.
+There is good support for furigana in HTML via the &lt;ruby&gt; element.
 
 <pre>&lt;ruby&gt;
-                    漢 <rp>(</rp><rt>かん</rt><rp>)</rp>
-                    字 <rp>(</rp><rt>じ</rt><rp>)</rp>
+                    漢 &lt;rp&gt;(&lt;/rp&gt;&lt;rt&gt;かん&lt;/rt&gt;&lt;rp&gt;)&lt;/rp&gt;
+                    字 &lt;rp&gt;(&lt;/rp&gt;&lt;rt&gt;じ&lt;/rt&gt;&lt;rp&gt;)&lt;/rp&gt;
 &lt;/ruby&gt;</pre>
 
 
